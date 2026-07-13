@@ -1,0 +1,88 @@
+.manage-container{
+    max-width:1000px;
+    margin:50px auto;
+}
+
+.manage-container h1{
+    text-align:center;
+    margin-bottom:35px;
+}
+
+.manage-card{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    background:white;
+    padding:20px;
+    margin-bottom:20px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.manage-card img{
+    width:120px;
+    height:90px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+.manage-info{
+    flex:1;
+    margin-left:25px;
+}
+
+.manage-buttons{
+    display:flex;
+    gap:15px;
+}
+
+.manage-buttons a:first-child{
+    background:#ff9800;
+}
+
+.manage-buttons a:last-child{
+    background:#e53935;
+}
+
+.manage-buttons a{
+    text-decoration:none;
+    color:white;
+    padding:10px 18px;
+    border-radius:8px;
+    transition:.3s;
+    flex:1;
+    min-width:120px;
+    text-align:center;
+}
+
+.manage-buttons a:hover{
+    transform:scale(1.05);
+}
+
+
+@media (max-width: 768px){
+
+    .manage-card{
+        flex-direction:column;
+        text-align:center;
+        gap:20px;
+    }
+
+    .manage-info{
+
+        margin-left:0;
+
+    }
+
+    .manage-buttons{
+        width:100%;
+        justify-content:center;
+        flex-wrap:wrap;
+    }
+    
+    .manage-card img{
+        width:180px;
+        height:130px;
+    }
+
+}
